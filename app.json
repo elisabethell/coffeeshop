@@ -32,6 +32,19 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan Kedai Kopi Senja mengakses kamera untuk scan QR meja dan foto pesanan.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan Kedai Kopi Senja mengakses lokasi Anda untuk menghitung jarak ke kedai."
+        }
       ]
     ],
     "experiments": {
